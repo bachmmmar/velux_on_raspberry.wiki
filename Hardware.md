@@ -9,3 +9,14 @@ In my case I've used two Toshiba - TLP291-4 to connect the up button and the ope
 
 I've used some magnet wire to connect the button traces on the backside of the PCB (see image).
 ![](https://github.com/bachmmmar/velux_on_raspberry/blob/master/wiki/images/pcb.jpg?raw=true)
+
+
+After soldering the magnet wire to the appropriate button matrix signals, the remote control can be reassembled. The magnet wire and supply wires have to come out of the battery box. Next step is to connect the magnet wires to the optocoupler (see image).
+![](https://github.com/bachmmmar/velux_on_raspberry/blob/master/wiki/images/optocopler.jpg?raw=true)
+
+# GPIO
+The optocoplers are connected to the following GPIOs:
+* GPIO 22 <-> open Button
+* GPIO 24 <-> close Button
+* GPIO 23 <-> up Button (change Product)
+* GPIO 17 <-> Remote control supply voltage
