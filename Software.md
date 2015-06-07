@@ -1,7 +1,17 @@
-##Software
-The Software part consists of Raspberry Pi configuration and the script to togle the GPIOs in the right way.
+#Software
+The Software part consists of Raspberry Pi configuration and the script to toggle the GPIOs in the right way.
 
-The configuration does
+## Setup
+The setup script (<git>/scripts/setup_raspberry.sh) does:
 * install the Apache Webserver
 * install PHP
-* configure GPIOs to be accesssed by userspace programm ([Access GPIO without root](https://dissectionbydavid.wordpress.com/2013/10/21/raspberry-pi-using-gpio-wiringpi-without-root-sudo-access/))
+* installs wiring Pi for GPIO access
+* adds a gpio configuration startscript (<git>/scripts/gpio_access_rights.sh)
+* adds the www-data user to the GPIO group
+* copy the scripts from <git>/www to the apache www folder
+
+## GPIO Definitions
+To use other GPIOs you have to modify the gpio_access_rights.sh and the access_remote.sh scripts. 
+
+## Other Products
+To add your own products simply modify the _device_array_ in the velux.php script.
